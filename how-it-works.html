@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Двухконтурная схема ВВЭР — Как работает АЭС</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">АЭС ВВЭР-1200</a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="how-it-works.html" class="nav-link active">Двухконтурная схема</a>
+        <a href="heat-exchanger.html" class="nav-link">Узлы станции</a>
+        <a href="power-transmission.html" class="nav-link">Передача энергии</a>
+        <a href="professions.html" class="nav-link">Профессии</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> / <span>Двухконтурная схема ВВЭР</span></div>
+        <h1 class="page-title">Двухконтурная схема реактора ВВЭР</h1>
+        <p class="page-lead">
+          В водо-водяном энергетическом реакторе теплоноситель и рабочее тело турбины разделены на два независимых замкнутых контура. Вода 1-го и 2-го контуров никогда не смешивается.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cols-2">
+          <div class="panel">
+            <div class="info-block">
+              <h3>Первый контур (радиоактивный)</h3>
+              <p>
+                <strong>Тракт:</strong> реактор ВВЭР → горячая нитка → трубки парогенератора → главный циркуляционный насос (ГЦН) → обратно в реактор.
+              </p>
+              <p style="margin-top: 10px;">
+                Вода находится под давлением 16 МПа, поэтому при нагреве до 328 °C она не кипит. Она одновременно отводит тепло от тепловыделяющих сборок и служит замедлителем нейтронов. Весь первый контур расположен внутри герметичной защитной оболочки (контейнмента).
+              </p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="info-block">
+              <h3>Второй контур (нерадиоактивный)</h3>
+              <p>
+                <strong>Тракт:</strong> парогенератор → турбины ТВД и ТНД → конденсатор → ПНД → деаэратор и питательный насос → ПВД → обратно в парогенератор.
+              </p>
+              <p style="margin-top: 10px;">
+                Химически обессоленная вода омывает трубки парогенератора снаружи и при давлении 6,8 МПа превращается в пар. Пар вращает турбину, конденсируется и подогревается в системе регенерации, повышая КПД энергоблока.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Пошаговая интерактивная анимация цикла (тёмно-синий блок, как в шаблоне) -->
+    <section class="section section--navy">
+      <div class="container">
+        <div class="sec-head sec-head--single">
+          <h2 class="sec-title">Пошаговый разбор <span>теплового цикла</span></h2>
+          <p class="sec-lead">
+            Переключайте этапы вручную или запустите автоматическое воспроизведение, чтобы проследить движение теплоносителя и пара по обоим контурам.
+          </p>
+        </div>
+
+        <div class="stepper-stage">
+          <div class="stepper-toolbar">
+            <div class="step-tabs" role="group" aria-label="Этапы цикла">
+              <button class="step-btn active" type="button" data-step="1" aria-pressed="true">01. Реактор</button>
+              <button class="step-btn" type="button" data-step="2" aria-pressed="false">02. Парогенератор</button>
+              <button class="step-btn" type="button" data-step="3" aria-pressed="false">03. ГЦН</button>
+              <button class="step-btn" type="button" data-step="4" aria-pressed="false">04. Турбины</button>
+              <button class="step-btn" type="button" data-step="5" aria-pressed="false">05. Конденсатор</button>
+              <button class="step-btn" type="button" data-step="6" aria-pressed="false">06. ПНД и ПВД</button>
+            </div>
+            <button class="step-play" id="cycle-play-btn" type="button">Запустить цикл</button>
+          </div>
+
+          <div class="step-progress" aria-hidden="true">
+            <div class="step-progress__fill" id="cycle-progress-fill"></div>
+          </div>
+
+          <div class="stepper-body">
+            <div class="stepper-readout" id="cycle-step-desc"></div>
+
+            <div class="scheme-viewport" style="background: rgba(6, 47, 94, 0.55); border: 1px solid rgba(255,255,255,0.12);">
+              <svg id="cycle-svg" class="scheme-svg" viewBox="0 0 1000 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пошаговая схема двухконтурного цикла ВВЭР">
+                <!-- Магистрали (строго от края до края узлов, без пересечений) -->
+                <path id="c-loop1-hot" class="cycle-part flow-line" d="M 150 115 L 285 115" stroke="#f27a32" stroke-width="4.5" />
+                <path id="c-loop1-cold" class="cycle-part flow-line" d="M 285 185 L 242 185 M 194 185 L 150 185" stroke="#f7a570" stroke-width="4.5" />
+                <path id="c-loop2-steam" class="cycle-part flow-line" d="M 425 115 L 545 115" stroke="#63b5e8" stroke-width="4.5" />
+                <path id="c-shaft" class="cycle-part" d="M 685 122 L 735 122" stroke="#34d399" stroke-width="5" />
+                <path id="c-loop2-to-cond" class="cycle-part flow-line" d="M 615 165 L 615 235" stroke="#8bd4ff" stroke-width="4" />
+                <path id="c-loop2-return" class="cycle-part flow-line" d="M 545 270 L 515 270 M 425 270 L 400 270 M 355 245 L 355 205" stroke="#63b5e8" stroke-width="4" />
+                <path id="c-loop3" class="cycle-part flow-line--slow" d="M 685 260 L 765 260 M 765 282 L 685 282" stroke="#9ecff0" stroke-width="3.5" />
+
+                <!-- Узлы -->
+                <g id="c-reactor" class="cycle-part">
+                  <rect x="30" y="80" width="120" height="130" rx="4" fill="#07355e" stroke="#f27a32" stroke-width="2" />
+                  <text x="90" y="140" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Реактор</text>
+                  <text x="90" y="160" text-anchor="middle" fill="#f7a570" font-size="11">16 МПа · 328 °C</text>
+                </g>
+
+                <g id="c-gcn" class="cycle-part">
+                  <circle cx="218" cy="185" r="24" fill="#07355e" stroke="#f7a570" stroke-width="2" />
+                  <text x="218" y="189" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">ГЦН</text>
+                </g>
+
+                <g id="c-sg" class="cycle-part">
+                  <rect x="285" y="80" width="140" height="125" rx="4" fill="#07355e" stroke="#63b5e8" stroke-width="2" />
+                  <text x="355" y="138" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Парогенератор</text>
+                  <text x="355" y="158" text-anchor="middle" fill="#8bd4ff" font-size="11">1-й → 2-й контур</text>
+                </g>
+
+                <g id="c-turbine" class="cycle-part">
+                  <rect x="545" y="80" width="140" height="85" rx="4" fill="#07355e" stroke="#63b5e8" stroke-width="2" />
+                  <text x="615" y="118" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">ТВД + ТНД</text>
+                  <text x="615" y="138" text-anchor="middle" fill="#8bd4ff" font-size="11">3 000 об/мин</text>
+                </g>
+
+                <g id="c-gen" class="cycle-part">
+                  <rect x="735" y="80" width="140" height="85" rx="4" fill="#07355e" stroke="#34d399" stroke-width="2" />
+                  <text x="805" y="118" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Генератор</text>
+                  <text x="805" y="138" text-anchor="middle" fill="#6ee7b7" font-size="11">1 200 МВт · 24 кВ</text>
+                </g>
+
+                <g id="c-condenser" class="cycle-part">
+                  <rect x="545" y="235" width="140" height="70" rx="4" fill="#07355e" stroke="#8bd4ff" stroke-width="2" />
+                  <text x="615" y="274" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Конденсатор</text>
+                </g>
+
+                <g id="c-cooling" class="cycle-part">
+                  <rect x="765" y="235" width="160" height="70" rx="4" fill="#07355e" stroke="#9ecff0" stroke-width="2" />
+                  <text x="845" y="274" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Градирня / Озеро</text>
+                </g>
+
+                <g id="c-pnd" class="cycle-part">
+                  <rect x="425" y="245" width="90" height="50" rx="4" fill="#07355e" stroke="#63b5e8" stroke-width="2" />
+                  <text x="470" y="274" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">ПНД</text>
+                </g>
+
+                <g id="c-pvd" class="cycle-part">
+                  <rect x="310" y="245" width="90" height="50" rx="4" fill="#07355e" stroke="#f27a32" stroke-width="2" />
+                  <text x="355" y="274" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">ПВД</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Образовательный портал «Как работает АЭС с реактором ВВЭР», 2026</span>
+      <a href="index.html">На главную</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

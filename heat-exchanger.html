@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Теплообменник (Парогенератор) — АЭС ВВЭР-1200</title>
+  <meta name="description" content="Ключевой барьер между первым радиоактивным и вторым нерадиоактивным контурами АЭС ВВЭР-1200." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">АЭС ВВЭР-1200</a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="how-it-works.html" class="nav-link">Двухконтурная схема</a>
+        <a href="heat-exchanger.html" class="nav-link active">Узлы станции</a>
+        <a href="power-transmission.html" class="nav-link">Передача энергии</a>
+        <a href="professions.html" class="nav-link">Профессии</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <a href="index.html#blocks-map">Узлы станции</a>
+          <span>/</span>
+          <span>ПГВ-1000М</span>
+        </div>
+        <h1 class="page-title">Теплообменник (Парогенератор)</h1>
+        <p class="page-lead">Ключевой барьер между первым радиоактивным и вторым нерадиоактивным контурами АЭС ВВЭР-1200.</p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="unit-layout">
+          <div class="panel panel--flush">
+            <div class="panel-head">
+              <h2>Схема работы парогенератора ПГВ-1000М</h2>
+            </div>
+            <canvas class="unit-canvas" data-unit-anim="heat-exchanger" role="img" aria-label="Схема работы парогенератора ПГВ-1000М"></canvas>
+            <div class="panel-caption">Горячий теплоноситель 1-го контура (328 °C, 16 МПа) движется внутри U-образных трубок и передаёт тепло кипящей воде 2-го контура без смешивания сред.</div>
+          </div>
+
+          <div class="panel">
+            <div class="info-block">
+              <h3>Назначение узла</h3>
+              <p>Парогенератор принимает тепло от нагретого в реакторе теплоносителя первого контура и использует его для испарения чистой питательной воды второго контура. В энергоблоке ВВЭР-1200 работают 4 горизонтальных парогенератора ПГВ-1000М.</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Принцип работы и физика процесса</h3>
+              <p>Через стенки более чем 11 000 тонкостенных U-образных трубок из нержавеющей аустенитной стали происходит поверхностный теплообмен. Внутри трубок вода под давлением 16,0 МПа охлаждается с 328 °C до 298 °C без кипения. Снаружи при давлении 6,8 МПа кипит чистая вода второго контура; влажный пар проходит жалюзийные сепараторы и выходит сухим насыщенным (влажность менее 0,2%).</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Роль в схеме и связь с соседями</h3>
+              <p>Парогенератор физически изолирует радиоактивный первый контур от турбинного зала. Принимает горячую воду от реактора ВВЭР, возвращает охлаждённую через ГЦН обратно в активную зону, а сухой пар направляет в турбину высокого давления (ТВД), принимая взамен подогретую питательную воду из ПВД.</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Реалистичные параметры ВВЭР-1200</h3>
+              <table class="param-table">
+                <tbody>
+                  <tr><td>Тип аппарата</td><td>Горизонтальный ПГВ-1000М</td></tr>
+                  <tr><td>Количество на энергоблок</td><td>4 шт.</td></tr>
+                  <tr><td>Тепловая мощность одного ПГ</td><td>800 МВт</td></tr>
+                  <tr><td>Давление 1-го / 2-го контура</td><td>16,0 / 6,8 МПа</td></tr>
+                  <tr><td>Температура 1-го контура (вход / выход)</td><td>328 / 298 °C</td></tr>
+                  <tr><td>Температура насыщенного пара</td><td>284 °C</td></tr>
+                  <tr><td>Паропроизводительность одного ПГ</td><td>1 602 т/ч</td></tr>
+                  <tr><td>Количество теплообменных трубок</td><td>10 978 шт.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <nav class="unit-pager" aria-label="Навигация между узлами">
+          <a href="index.html#blocks-map" class="btn btn--outline">← Назад к карте узлов</a>
+          <div class="unit-pager__neighbors">
+            <a href="lp-heater.html" class="btn btn--outline">← ПНД</a>
+            <a href="hp-turbine.html" class="btn btn--primary">ТВД →</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Образовательный портал «Как работает АЭС с реактором ВВЭР», 2026</span>
+      <a href="about.html">Цель, источники и автор</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

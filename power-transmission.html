@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Передача электроэнергии от АЭС к потребителю — ВВЭР-1200</title>
+  <meta name="description" content="Как электроэнергия с генератора АЭС передаётся по линиям электропередачи 330–500 кВ, понижается на подстанциях и поступает потребителям." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">АЭС ВВЭР-1200</a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="how-it-works.html" class="nav-link">Двухконтурная схема</a>
+        <a href="heat-exchanger.html" class="nav-link">Узлы станции</a>
+        <a href="power-transmission.html" class="nav-link active">Передача энергии</a>
+        <a href="professions.html" class="nav-link">Профессии</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>Передача электроэнергии</span>
+        </div>
+        <h1 class="page-title">Передача электроэнергии потребителям</h1>
+        <p class="page-lead">
+          От выводов синхронного турбогенератора АЭС до городских сетей и промышленных предприятий: зачем напряжение повышают до 500 кВ и как обеспечивается надёжность энергосистемы.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="scheme-frame">
+          <div class="scheme-bar">
+            <div class="scheme-status">
+              <strong>Цепочка выдачи мощности энергоблока 1 200 МВт</strong> — ступенчатое повышение и понижение напряжения
+            </div>
+            <div class="scheme-legend">
+              <span class="legend-item"><span class="legend-swatch legend-swatch--electric"></span>Переменный ток 50 Гц</span>
+              <span class="legend-item"><span class="legend-swatch legend-swatch--steam"></span>Трансформация и защита</span>
+            </div>
+          </div>
+
+          <div class="scheme-viewport">
+            <svg class="scheme-svg" viewBox="0 0 1120 250" role="img" aria-label="Схема передачи электроэнергии: АЭС, повышающий трансформатор, ЛЭП, понижающие подстанции, распределительная сеть, потребитель">
+              <!-- Линии передачи тока -->
+              <line x1="168" y1="115" x2="220" y2="115" stroke="#149668" stroke-width="3.5" class="flow-line" />
+              <line x1="364" y1="115" x2="418" y2="115" stroke="#149668" stroke-width="4" class="flow-line" />
+              <line x1="562" y1="115" x2="616" y2="115" stroke="#149668" stroke-width="4" class="flow-line" />
+              <line x1="760" y1="115" x2="814" y2="115" stroke="#086db3" stroke-width="3.5" class="flow-line" />
+              <line x1="958" y1="115" x2="1000" y2="115" stroke="#086db3" stroke-width="3" class="flow-line" />
+
+              <!-- 1. Генератор АЭС -->
+              <g>
+                <rect x="20" y="54" width="148" height="122" fill="#ffffff" stroke="#063568" stroke-width="1.8" />
+                <text x="94" y="84" text-anchor="middle" fill="#086db3" font-size="11" font-weight="700">ЭТАП 01</text>
+                <text x="94" y="108" text-anchor="middle" fill="#063568" font-size="15" font-weight="800">Генератор АЭС</text>
+                <text x="94" y="130" text-anchor="middle" fill="#149668" font-size="14" font-weight="700">24 кВ · 50 Гц</text>
+                <text x="94" y="152" text-anchor="middle" fill="#5d6f80" font-size="11">1 200 МВт</text>
+              </g>
+
+              <!-- 2. Повышающий трансформатор -->
+              <g>
+                <rect x="220" y="54" width="144" height="122" fill="#f5f8fa" stroke="#086db3" stroke-width="1.8" />
+                <text x="292" y="84" text-anchor="middle" fill="#086db3" font-size="11" font-weight="700">ЭТАП 02</text>
+                <text x="292" y="105" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">Повышающий</text>
+                <text x="292" y="123" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">трансформатор</text>
+                <text x="292" y="148" text-anchor="middle" fill="#149668" font-size="13" font-weight="700">24 → 500 кВ</text>
+              </g>
+
+              <!-- 3. Магистральная ЛЭП -->
+              <g>
+                <rect x="418" y="54" width="144" height="122" fill="#ffffff" stroke="#149668" stroke-width="1.8" />
+                <text x="490" y="84" text-anchor="middle" fill="#149668" font-size="11" font-weight="700">ЭТАП 03</text>
+                <text x="490" y="108" text-anchor="middle" fill="#063568" font-size="15" font-weight="800">Магистральная ЛЭП</text>
+                <text x="490" y="130" text-anchor="middle" fill="#149668" font-size="13" font-weight="700">330 / 500 / 750 кВ</text>
+                <text x="490" y="152" text-anchor="middle" fill="#5d6f80" font-size="11">Сотни километров</text>
+              </g>
+
+              <!-- 4. Понижающая подстанция -->
+              <g>
+                <rect x="616" y="54" width="144" height="122" fill="#f5f8fa" stroke="#086db3" stroke-width="1.8" />
+                <text x="688" y="84" text-anchor="middle" fill="#086db3" font-size="11" font-weight="700">ЭТАП 04</text>
+                <text x="688" y="105" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">Понижающая</text>
+                <text x="688" y="123" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">подстанция</text>
+                <text x="688" y="148" text-anchor="middle" fill="#086db3" font-size="13" font-weight="700">500 → 110 → 10 кВ</text>
+              </g>
+
+              <!-- 5. Распределительная сеть -->
+              <g>
+                <rect x="814" y="54" width="144" height="122" fill="#ffffff" stroke="#086db3" stroke-width="1.8" />
+                <text x="886" y="84" text-anchor="middle" fill="#086db3" font-size="11" font-weight="700">ЭТАП 05</text>
+                <text x="886" y="105" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">Распределительная</text>
+                <text x="886" y="123" text-anchor="middle" fill="#063568" font-size="14" font-weight="800">сеть (ТП)</text>
+                <text x="886" y="148" text-anchor="middle" fill="#086db3" font-size="13" font-weight="700">10 → 0,4 кВ</text>
+              </g>
+
+              <!-- 6. Потребитель -->
+              <g>
+                <rect x="1000" y="54" width="102" height="122" fill="#063568" stroke="#063568" stroke-width="1.8" />
+                <text x="1051" y="84" text-anchor="middle" fill="#63b5e8" font-size="11" font-weight="700">ЭТАП 06</text>
+                <text x="1051" y="108" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">Потребитель</text>
+                <text x="1051" y="132" text-anchor="middle" fill="#8bd4ff" font-size="13" font-weight="700">220 / 380 В</text>
+                <text x="1051" y="152" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-size="11">Дома и заводы</text>
+              </g>
+
+              <!-- Подписи под осью -->
+              <text x="560" y="216" text-anchor="middle" fill="#5d6f80" font-size="12">
+                Повышение напряжения в 20 раз (с 24 кВ до 500 кВ) уменьшает силу тока в 20 раз и снижает тепловые потери в проводах в 400 раз
+              </text>
+            </svg>
+          </div>
+
+          <canvas class="unit-canvas" data-unit-anim="power-transmission" style="height: 132px;" role="img" aria-label="Анимация движения переменного тока по магистральной ЛЭП"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cols-3">
+          <article class="panel">
+            <div class="info-block">
+              <h3>Зачем повышают напряжение</h3>
+              <p>
+                Турбогенератор ВВЭР-1200 выдаёт мощность около 1 200 МВт при напряжении 24 кВ, что соответствует огромной силе тока. По закону Джоуля — Ленца тепловые потери в проводах равны <strong>P<sub>потерь</sub> = I<sup>2</sup> · R</strong>.
+              </p>
+              <p style="margin-top: 10px;">
+                Если повысить напряжение блочным трансформатором с 24 кВ до 500 кВ (почти в 21 раз), сила тока I уменьшается во столько же раз, а потери энергии на нагрев проводов падают более чем в 400 раз. Это позволяет передавать гигаватты мощности на сотни километров с КПД свыше 95%.
+              </p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="info-block">
+              <h3>Этапы трансформации и распределения</h3>
+              <p>
+                С открытого распределительного устройства (ОРУ) АЭС ток уходит по магистральным ЛЭП 330, 500 или 750 кВ в Единую энергосистему. На узловых районных подстанциях напряжение ступенчато снижают до 220/110 кВ для питания крупных заводов и городских центров.
+              </p>
+              <p style="margin-top: 10px;">
+                Далее городские подстанции понижают напряжение до 10 или 6 кВ, а квартальные трансформаторные подстанции (ТП) доводят его до стандартных 380 В (три фазы) и 220 В (одна фаза) в розетках потребителей.
+              </p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="info-block">
+              <h3>Защита и надёжность энергосистемы</h3>
+              <p>
+                Высоковольтные линии оснащаются быстродействующей релейной защитой, элегазовыми выключателями, грозозащитными тросами и ограничителями перенапряжений. При коротком замыкании повреждённый участок отключается за доли секунды (40–80 мс).
+              </p>
+              <p style="margin-top: 10px;">
+                От каждой АЭС отходит несколько независимых ЛЭП: потеря одной линии не нарушает выдачу мощности, а собственные нужды станции всегда резервируются от внешних сетей и дизель-генераторных установок.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <nav class="unit-pager" aria-label="Переходы по разделам">
+          <a href="how-it-works.html" class="btn btn--outline">← Двухконтурная схема</a>
+          <div class="unit-pager__neighbors">
+            <a href="professions.html" class="btn btn--primary">Профессии на АЭС →</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Образовательный портал «Как работает АЭС с реактором ВВЭР», 2026</span>
+      <a href="about.html">Цель, источники и автор</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

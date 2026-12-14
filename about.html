@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О проекте — Как работает АЭС с реактором ВВЭР</title>
+  <meta name="description" content="Цель, задачи, научно-технические источники и сведения об авторе образовательного портала о двухконтурной АЭС ВВЭР." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">АЭС ВВЭР-1200</a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="how-it-works.html" class="nav-link">Двухконтурная схема</a>
+        <a href="heat-exchanger.html" class="nav-link">Узлы станции</a>
+        <a href="power-transmission.html" class="nav-link">Передача энергии</a>
+        <a href="professions.html" class="nav-link">Профессии</a>
+        <a href="about.html" class="nav-link active">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>О проекте</span>
+        </div>
+        <h1 class="page-title">О проекте</h1>
+        <p class="page-lead">
+          Образовательный веб-портал создан для наглядного, инженерно точного и доступного объяснения принципа работы современной двухконтурной атомной электростанции с реактором ВВЭР-1200.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cols-2">
+          <article class="panel">
+            <div class="info-block">
+              <h3>Цель проекта</h3>
+              <p>
+                Сформировать у школьников, студентов и всех интересующихся энергетикой целостное представление о том, как энергия деления ядер урана-235 преобразуется в электроэнергию, почему двухконтурная схема обеспечивает радиационную изоляцию турбины и градирни и какую роль играют специалисты атомной отрасли.
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3>Ключевые задачи</h3>
+              <p>1. Показать полную технологическую цепочку АЭС в виде единой интерактивной векторной схемы с переходом к каждому узлу.</p>
+              <p style="margin-top: 8px;">2. Разъяснить физику работы всех 8 ключевых узлов (теплообменник, ПВД, ТВД, ТНД, конденсатор, градирня, озеро-охладитель, ПНД) с реалистичными параметрами ВВЭР-1200 и индивидуальными анимациями.</p>
+              <p style="margin-top: 8px;">3. Проследить путь электроэнергии от выводов генератора 24 кВ через повышающие трансформаторы и ЛЭП 500 кВ до конечного потребителя.</p>
+              <p style="margin-top: 8px;">4. Познакомить с 10 ведущими инженерными профессиями и структурой руководства атомной станции.</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="info-block">
+              <h3>Научно-технические источники</h3>
+              <p>В основе описаний, температурных и барических параметров лежат открытые учебные и справочные материалы по отечественным реакторным установкам ВВЭР:</p>
+              <table class="param-table" style="margin-top: 12px;">
+                <tbody>
+                  <tr><td>Проект ВВЭР-1200 (АЭС-2006)</td><td>Госкорпорация «Росатом»</td></tr>
+                  <tr><td>Парогенераторы ПГВ-1000М</td><td>ОКБ «Гидропресс»</td></tr>
+                  <tr><td>Учебное пособие по АЭС</td><td>НИЯУ МИФИ / МЭИ</td></tr>
+                  <tr><td>Принципы безопасности</td><td>МАГАТЭ / ФНП</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="info-block">
+              <h3>Автор и техническая реализация</h3>
+              <p>
+                Проект выполнен в рамках учебно-образовательной инициативы по современной атомной энергетике. Реализован на чистом HTML5, CSS3 и Vanilla JavaScript (ES6+) без сторонних фреймворков и сборщиков: все схемы построены в масштабируемой векторной графике SVG, а физические процессы в узлах визуализированы на HTML5 Canvas.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <nav class="unit-pager" aria-label="Возврат на главную">
+          <a href="index.html" class="btn btn--outline">← На главную страницу</a>
+          <div class="unit-pager__neighbors">
+            <a href="how-it-works.html" class="btn btn--primary">Изучить двухконтурную схему →</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Образовательный портал «Как работает АЭС с реактором ВВЭР», 2026</span>
+      <a href="index.html">На главную</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

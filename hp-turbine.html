@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Турбина высокого давления — АЭС ВВЭР-1200</title>
+  <meta name="description" content="Первая ступень преобразования тепловой и потенциальной энергии свежего пара в механическое вращение ротора." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">АЭС ВВЭР-1200</a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="how-it-works.html" class="nav-link">Двухконтурная схема</a>
+        <a href="heat-exchanger.html" class="nav-link active">Узлы станции</a>
+        <a href="power-transmission.html" class="nav-link">Передача энергии</a>
+        <a href="professions.html" class="nav-link">Профессии</a>
+        <a href="about.html" class="nav-link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <a href="index.html#blocks-map">Узлы станции</a>
+          <span>/</span>
+          <span>ТВД</span>
+        </div>
+        <h1 class="page-title">Турбина высокого давления</h1>
+        <p class="page-lead">Первая ступень преобразования тепловой и потенциальной энергии свежего пара в механическое вращение ротора.</p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="unit-layout">
+          <div class="panel panel--flush">
+            <div class="panel-head">
+              <h2>Расширение пара в цилиндре высокого давления</h2>
+            </div>
+            <canvas class="unit-canvas" data-unit-anim="hp-turbine" role="img" aria-label="Расширение пара в цилиндре высокого давления"></canvas>
+            <div class="panel-caption">Свежий насыщенный пар давлением 6,8 МПа разгоняется в сопловых аппаратах и воздействует на рабочие лопатки ротора (3000 об/мин).</div>
+          </div>
+
+          <div class="panel">
+            <div class="info-block">
+              <h3>Назначение узла</h3>
+              <p>Цилиндр высокого давления (ЦВД / ТВД) принимает весь поток свежего сухого насыщенного пара из парогенераторов и преобразует его энтальпию в крутящий момент на общем валу турбогенератора.</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Принцип работы и физика процесса</h3>
+              <p>Поток пара при 6,8 МПа и 284 °C последовательно проходит несколько ступеней: в неподвижных сопловых решётках давление падает, а скорость потока возрастает до сотен метров в секунду; затем струи пара ударяют по профилированным рабочим лопаткам ротора, создавая вращающий момент. В процессе расширения давление снижается примерно до 1,1 МПа, а влажность пара возрастает до 12–14%, поэтому после ТВД пар проходит сепаратор-пароперегреватель (СПП).</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Роль в схеме и связь с соседями</h3>
+              <p>ТВД вырабатывает около трети механической мощности турбоагрегата и обеспечивает паром регенеративные отборы ПВД. Соединена паропроводами свежего пара с парогенератором, а через СПП передаёт осушенный и перегретый пар в цилиндры низкого давления (ТНД).</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Реалистичные параметры ВВЭР-1200</h3>
+              <table class="param-table">
+                <tbody>
+                  <tr><td>Давление пара на входе</td><td>6,8 МПа</td></tr>
+                  <tr><td>Температура пара на входе</td><td>284 °C</td></tr>
+                  <tr><td>Давление на выходе из ТВД</td><td>1,1–1,2 МПа</td></tr>
+                  <tr><td>Частота вращения вала</td><td>3 000 об/мин (50 Гц)</td></tr>
+                  <tr><td>Расход свежего пара на блок</td><td>около 6 400 т/ч</td></tr>
+                  <tr><td>Осушка после ТВД</td><td>Сепаратор-пароперегреватель (СПП)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <nav class="unit-pager" aria-label="Навигация между узлами">
+          <a href="index.html#blocks-map" class="btn btn--outline">← Назад к карте узлов</a>
+          <div class="unit-pager__neighbors">
+            <a href="heat-exchanger.html" class="btn btn--outline">← Теплообменник</a>
+            <a href="lp-turbine.html" class="btn btn--primary">ТНД →</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Образовательный портал «Как работает АЭС с реактором ВВЭР», 2026</span>
+      <a href="about.html">Цель, источники и автор</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
