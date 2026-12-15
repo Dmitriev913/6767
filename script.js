@@ -292,9 +292,10 @@ function initLeadershipModal() {
   if (!cards.length || !backdrop) return;
 
   const leaders = {
-    alekseev: {
-      name: 'Алексеев Тимофей',
+    timofeev: {
+      name: 'Алексей Тимофеев',
       role: 'Начальник АЭС',
+      photo: 'images/timofeev.jpg',
       bio: 'Окончил НИЯУ МИФИ по специальности «Атомные электрические станции и установки». Более 20 лет опыта в эксплуатации энергоблоков ВВЭР-1000 и ВВЭР-1200. Прошёл путь от инженера управления реактором до руководителя станции.',
       zone: 'Общее руководство станцией, ядерная и радиационная безопасность, взаимодействие с органами регулирования, стратегическое развитие и культура безопасности.',
       quote: 'Надёжность атомной станции строится на дисциплине, понимании физики процессов и безусловном приоритете безопасности над любыми производственными планами.'
@@ -302,6 +303,7 @@ function initLeadershipModal() {
     terentyeva: {
       name: 'Виктория Терентьева',
       role: 'Заместитель главного инженера по ядерной безопасности и надёжности',
+      photo: 'images/terentyeva.jpg',
       bio: 'Специалист в области нейтронно-физических расчётов и вероятностного анализа безопасности. Руководит службой контроля эксплуатационных пределов и противоаварийной готовности.',
       zone: 'Контроль соблюдения технологического регламента, анализ эксплуатационных событий, радиационный мониторинг и независимая экспертиза технических решений.',
       quote: 'Безопасность — это не разовый аудит, а непрерывная проверка каждого физического и организационного барьера защиты.'
@@ -309,6 +311,7 @@ function initLeadershipModal() {
     aleksandrova: {
       name: 'Маша Александрова',
       role: 'Руководитель направления подготовки персонала и модернизации',
+      photo: 'images/aleksandrova.jpg',
       bio: 'Специалист по полномасштабным тренажёрам блочных пунктов управления (БПУ) и инженерной психологии. Курирует программы допуска оперативных смен и внедрение систем предиктивной диагностики.',
       zone: 'Обучение и аттестация оперативного персонала, развитие инженерных компетенций, сопровождение программ модернизации оборудования.',
       quote: 'Даже самая совершенная автоматика ВВЭР требует инженера, который понимает каждый теплофизический процесс в деталях.'
@@ -317,6 +320,7 @@ function initLeadershipModal() {
 
   const mName = document.getElementById('modal-leader-name');
   const mRole = document.getElementById('modal-leader-role');
+  const mPhoto = document.getElementById('modal-leader-photo');
   const mBio = document.getElementById('modal-leader-bio');
   const mZone = document.getElementById('modal-leader-zone');
   const mQuote = document.getElementById('modal-leader-quote');
@@ -326,6 +330,10 @@ function initLeadershipModal() {
     if (!data) return;
     mName.textContent = data.name;
     mRole.textContent = data.role;
+    if (mPhoto) {
+      mPhoto.src = data.photo;
+      mPhoto.alt = data.name;
+    }
     mBio.textContent = data.bio;
     mZone.textContent = data.zone;
     mQuote.textContent = `«${data.quote}»`;

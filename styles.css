@@ -979,16 +979,28 @@ img {
   background: #f5fafd;
 }
 
-.leader-initials {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  background: var(--navy);
-  color: var(--white);
-  font-size: 15px;
-  font-weight: 700;
-  margin-bottom: 20px;
+.leader-photo {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--line);
+  margin-bottom: 18px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.modal-photo {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
 }
 
 .leader-card h3 {

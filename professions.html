@@ -56,10 +56,10 @@
         </div>
 
         <div class="leader-grid">
-          <article class="leader-card" data-leader="alekseev" tabindex="0" role="button" aria-haspopup="dialog">
+          <article class="leader-card" data-leader="timofeev" tabindex="0" role="button" aria-haspopup="dialog">
             <div>
-              <div class="leader-initials">АТ</div>
-              <h3>Алексеев Тимофей</h3>
+              <img class="leader-photo" src="images/timofeev.jpg" alt="Алексей Тимофеев" />
+              <h3>Алексей Тимофеев</h3>
               <div class="leader-role">Начальник АЭС</div>
               <p class="leader-summary">
                 Отвечает за общее руководство атомной станцией, ядерную и радиационную безопасность, культуру безопасности и выполнение государственного задания.
@@ -70,7 +70,7 @@
 
           <article class="leader-card" data-leader="terentyeva" tabindex="0" role="button" aria-haspopup="dialog">
             <div>
-              <div class="leader-initials">ВТ</div>
+              <img class="leader-photo" src="images/terentyeva.jpg" alt="Виктория Терентьева" />
               <h3>Виктория Терентьева</h3>
               <div class="leader-role">Заместитель главного инженера по ядерной безопасности</div>
               <p class="leader-summary">
@@ -82,7 +82,7 @@
 
           <article class="leader-card" data-leader="aleksandrova" tabindex="0" role="button" aria-haspopup="dialog">
             <div>
-              <div class="leader-initials">МА</div>
+              <img class="leader-photo" src="images/aleksandrova.jpg" alt="Маша Александрова" />
               <h3>Маша Александрова</h3>
               <div class="leader-role">Руководитель направления подготовки персонала и модернизации</div>
               <p class="leader-summary">
@@ -398,8 +398,13 @@
           <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
         </svg>
       </button>
-      <div id="modal-leader-role" class="leader-role"></div>
-      <h3 id="modal-leader-name" style="font-size: 24px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em;"></h3>
+      <div class="modal-header">
+        <img id="modal-leader-photo" class="modal-photo" src="" alt="" />
+        <div>
+          <div id="modal-leader-role" class="leader-role"></div>
+          <h3 id="modal-leader-name" style="font-size: 24px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em;"></h3>
+        </div>
+      </div>
 
       <div class="modal-section">
         <h4>Биография и опыт</h4>
